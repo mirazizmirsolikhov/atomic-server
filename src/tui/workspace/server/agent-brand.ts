@@ -23,6 +23,7 @@ const BRANDS: Record<string, [string, string]> = {
   'muse': ['(oo)', '#0082fb'],
   'hermes': ['<H>', '#e9be72'],
   'openclaw': ['>o<', '#f17474'],
+  'omp': ['[omp]', '#f2f4f4'],
   'vscode': ['</>', '#4ea8ec'],
   'jetbrains': ['[JB]', '#ed68c0'],
   'xcode': ['[X]', '#63b4f5'],

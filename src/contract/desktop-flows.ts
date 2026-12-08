@@ -30,6 +30,7 @@ export const CONNECTION_AGENTS = [
   { id: 'muse', label: 'Muse Code' },
   { id: 'hermes', label: 'Hermes Agent' },
   { id: 'openclaw', label: 'OpenClaw' },
+  { id: 'omp', label: 'oh-my-pi' },
   { id: 'vscode', label: 'VS Code' },
   { id: 'jetbrains', label: 'JetBrains' },
   { id: 'xcode', label: 'Xcode' },

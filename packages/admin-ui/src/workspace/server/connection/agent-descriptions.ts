@@ -20,6 +20,7 @@ export const AGENT_DESCRIPTIONS: Record<string, string> = {
   'atomic-agent': 'Local-first agent that browses, edits files, and runs commands.',
   'hermes': 'Self-improving AI agent built by Nous Research.',
   'openclaw': 'Personal AI assistant that bridges messaging apps to coding agents.',
+  'omp': 'A coding agent with the IDE wired in; a fork of pi.',
   'vscode': 'Use your local models in GitHub Copilot Chat.',
   'jetbrains': 'Connect AI Assistant in IntelliJ, PyCharm, WebStorm and other JetBrains IDEs.',
   'xcode': "Use your local models with Xcode's Coding Intelligence.",
